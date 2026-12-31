@@ -14,7 +14,7 @@ I work at <a href="https://enabel.be">Enabel</a>, the Belgian development agency
 * CyclingPlatform: equipment inventory, and a tablet app to follow the race
 * [StemStickers](https://stemstickers.be): race stickers for the stem
 * [DRENGR Performance](https://drengr.be): training planning for a coach and his riders, with Garmin/Wahoo sync
-* [Van Moer Logistics Cycling Team](https://vanmoerlogisticsct.be): website and members' area of a youth cycling club
+* [Van Moer Logistics Cycling Team](https://wielerteamwaasland.be): website and members' area of a youth cycling club
 
 More about them on [lagae.info](https://lagae.info) (in French and Dutch).
 

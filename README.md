@@ -1,6 +1,6 @@
 ### Hi there 👋
 
-I'm Damien Lagae: Tech Lead / Senior Developer // PHP - Symfony, team bike mechanic, husband and father of :girl: Lise & :boy: Lucas.
+I'm Damien Lagae: Tech Lead / Senior Developer // PHP - Symfony, team bike mechanic, husband and father of two.
 
 I work at <a href="https://enabel.be">Enabel</a>, the Belgian development agency, which implements the Belgian governmental cooperation in its partner countries. I lead the development of our in-house Symfony applications and maintain a few open source bundles under the <a href="https://github.com/enabel">@enabel</a> organization.
 
@@ -10,19 +10,26 @@ I work at <a href="https://enabel.be">Enabel</a>, the Belgian development agency
 * [enabel/partner-countries-bundle](https://github.com/enabel/partner-countries-bundle): partner countries management for Symfony
 * [enabel/enabel-bootstrap-theme](https://github.com/enabel/enabel-bootstrap-theme): Enabel Bootstrap theme
 
-:bike: On my free time I'm a mechanic for a cycling team, and I build tools for that too.
+:bike: In my free time I'm a mechanic for cycling teams, and I build the tools they're missing:
+* CyclingPlatform: equipment inventory, and a tablet app to follow the race
+* [StemStickers](https://stemstickers.be): race stickers for the stem
+* [DRENGR Performance](https://drengr.be): training planning for a coach and his riders, with Garmin/Wahoo sync
+* [Van Moer Logistics Cycling Team](https://vanmoerlogisticsct.be): website and members' area of a youth cycling club
+
+More about them on [lagae.info](https://lagae.info) (in French and Dutch).
 
 :wrench: I'm currently working with:
-* PHP 8.4+ / Symfony 7.4+
+* PHP 8.5+ / Symfony 8.2+
 * MySQL / MariaDB, Redis
 * Docker
-* GitHub Actions, GitLab CI/CD, Azure DevOps
+* GitHub Actions
 * Upsun (Platform.sh), Azure
 * PHPStorm :heart_eyes:
 
 :zap: Fun fact: I turn :coffee: and :pizza: into web applications
 
 :mailbox: How to reach me:
+* contact form: [lagae.info](https://lagae.info/#contact)
 * instagram: <a href="https://instagram.com/damienlagae">@damienlagae</a>
 * github: <a href="https://github.com/damienlagae">@damienlagae</a>
 
